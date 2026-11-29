@@ -39,6 +39,18 @@ code { font: 600 15px ui-monospace, "SF Mono", Menlo, monospace; background: #f4
   <h1>hebomb format</h1>
   <p class="lede">A plain way to write a lifting program so hebomb can bring it in exactly. Ask ChatGPT, Claude or any chatbot for a program and add: <em>"Write it in hebomb format (hebomb.com/format)."</em> Then copy the answer into hebomb, under Trainer, Program, Bring a program.</p>
 
+  <h2>The line to add to your ask</h2>
+  <p>Ask for the program you want, then add this. It works even in a chatbot that can't open links.</p>
+  <pre id="ask" style="white-space: pre-wrap">Write it in hebomb format (hebomb.com/format): first line "hebomb program: &lt;name&gt;", then "weeks: &lt;number&gt;" and "goal: &lt;build muscle, get stronger, lean out or stay fit&gt;". Then each training day as "Day 1: &lt;name&gt;" followed by one lift per line as "&lt;lift&gt; &lt;sets&gt;x&lt;reps&gt;" (reps can be a range like 8-12, "max", or seconds like 30s). No weights, no other text, in a code block.</pre>
+  <p><button id="copy" style="font: 800 16px Nunito, system-ui; color: #000; background: var(--cta); border: 0; border-radius: 999px; padding: 12px 22px; cursor: pointer">Copy the line</button></p>
+  <script>
+  document.getElementById('copy').onclick = async () => {
+    const t = document.getElementById('ask').textContent;
+    try { await navigator.clipboard.writeText(t); document.getElementById('copy').textContent = 'Copied'; } catch (e) {}
+    setTimeout(() => document.getElementById('copy').textContent = 'Copy the line', 2500);
+  };
+  </script>
+
   <h2>What it looks like</h2>
 <pre>hebomb program: Upper/Lower 4-Day
 weeks: 10
