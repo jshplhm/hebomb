@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hebomb colour options</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #121214; color: #ECECEE; }
+body { font: 400 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; display: flex; justify-content: center; padding: 28px 16px 72px; -webkit-font-smoothing: antialiased; }
+main { width: 100%; max-width: 760px; }
+.name { font-weight: 700; color: #98989F; text-decoration: none; }
+h1 { font-size: clamp(34px, 8vw, 52px); font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; margin: 40px 0 14px; }
+h2 { font-size: 26px; font-weight: 700; line-height: 1.2; margin: 64px 0 10px; }
+p, ul { margin-top: 10px; color: #98989F; text-wrap: pretty; }
+p strong, li strong { color: #ECECEE; font-weight: 600; }
+ul { padding-left: 22px; } li { margin-top: 6px; }
+.lede { font-size: 20px; }
+.strip { display: flex; height: 64px; border-radius: 16px; overflow: hidden; margin-top: 16px; }
+.strip i { flex: 1; }
+.strip i.g { flex: 3; }
+.keys { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font: 500 13px ui-monospace, "SF Mono", Menlo, monospace; color: #818187; }
+.keys b { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+
+/* one option = a page in its own colours */
+.opt { --g:#181D23; --edge:rgba(255,255,255,.07); --btn:#232A33; --track:#2E3640; --text:#EEF1F4; --sub:#9AA4AF; --muted:#858F9A;
+       background: var(--g); border-radius: 34px; padding: 22px 16px 18px; margin-top: 16px; color: var(--text); }
+.opt h3 { font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: .02em; }
+.opt .big { font-size: 34px; font-weight: 700; margin-top: 2px; }
+.card { border-radius: 20px; padding: 16px; margin-top: 14px; border: 1px solid transparent;
+        background: linear-gradient(var(--g), var(--g)) padding-box, linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.03)) border-box;
+        box-shadow: inset 0 18px 30px -24px rgba(255,255,255,.3); }
+.card .t { font-size: 20px; font-weight: 600; }
+.card .s { font-size: 15px; color: var(--sub); margin-top: 2px; }
+.cta { display: block; width: 100%; margin-top: 14px; padding: 14px; border-radius: 999px; border: 0; font: 600 17px system-ui; text-align: center; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; margin-top: 12px; font-size: 13px; color: var(--muted); }
+.week i { display: block; width: 22px; height: 22px; border-radius: 50%; margin: 6px auto 0; background: var(--track); }
+.nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+.nums div { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.nums small { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+.nums span { font-size: 15px; }
+.row { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 15px; }
+.row .f { width: 30px; height: 30px; border-radius: 50%; border: 2.5px solid; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; }
+.row .k { margin-left: auto; color: var(--sub); }
+.up { font-weight: 600; } .down { font-weight: 600; }
+svg { display: block; width: 100%; height: 90px; margin-top: 10px; }
+.ink { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; font: 500 12px ui-monospace, "SF Mono", Menlo, monospace; color: var(--muted); }
+.ink b { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+.pick { display: inline-block; font-size: 13px; font-weight: 600; color: #121214; background: #ECECEE; border-radius: 999px; padding: 2px 10px; margin-left: 8px; vertical-align: 4px; }
+footer { margin-top: 72px; padding-top: 16px; border-top: 1px solid #232326; font-size: 14px; color: #818187; }
+</style>
+</head>
+<body>
+<main>
+<a class="name" href="/design">hebomb design</a>
+<h1>Colour options</h1>
+<p class="lede">From the coral sign at the aquarium, 2026-12-23. A proposal, not the system yet: the system is still <a href="/design" style="color:#3DB85A">/design</a>.</p>
+
+<h2>Why the sign is calm</h2>
+<div class="strip"><i class="g" style="background:#2A3038"></i><i style="background:#F2F2F2"></i><i style="background:#9AD7F2"></i><i style="background:#F6B73C"></i><i style="background:#F5A24A"></i><i style="background:#F2703F"></i></div>
+<div class="keys"><span><b style="background:#2A3038"></b>ground #2A3038</span><span><b style="background:#F2F2F2"></b>words</span><span><b style="background:#9AD7F2"></b>ice #9AD7F2</span><span><b style="background:#F6B73C"></b>amber #F6B73C</span><span><b style="background:#F5A24A"></b>orange #F5A24A</span><span><b style="background:#F2703F"></b>coral #F2703F</span></div>
+<ul>
+<li><strong>The ground has a colour.</strong> A dark blue-grey, not a neutral black. The warm colours sit opposite it on the wheel, so they glow without shouting.</li>
+<li><strong>Only two families.</strong> One cool colour (ice blue) and one warm run (amber, orange, coral) that are neighbours. No green, purple or pink fighting them.</li>
+<li><strong>Every colour is light.</strong> They differ by hue, not by how loud they are. Nothing is a deep saturated fill.</li>
+<li><strong>Most of it is white.</strong> Colour is on the headings and a few labels.</li>
+</ul>
+<p>Hebomb today has the neutral ground, green, and seven more unrelated hues: yellow time, cyan distance, violet speed, pink-red heart, orange energy, plus a 4-colour chart set and 6 friend colours. That spread is the part that isn't calm. The options below fix it the way the sign does.</p>
+
+<h2>A. Deep sea, green kept <span class="pick">recommended</span></h2>
+<p>Ground goes blue-grey. Green stays you. Every other colour comes from the sign's two families: time amber, energy orange, heart coral, distance ice, speed a paler periwinkle. Friends and charts draw from the same five. Smallest change, biggest calm.</p>
+<div class="opt" style="--green:#3DB85A">
+  <h3>WEDNESDAY, DECEMBER 23</h3><div class="big">Today</div>
+  <div class="week"><span>M<i style="background:var(--green)"></i></span><span>T<i style="background:var(--green)"></i></span><span>W<i></i></span><span>T<i style="background:var(--green)"></i></span><span>F<i></i></span><span>S<i></i></span><span>S<i></i></span></div>
+  <div class="card"><div class="t">Push day</div><div class="s">Bench press, overhead press, dips</div><button class="cta" style="background:rgba(61,184,90,.16);color:#3DB85A">Start</button></div>
+  <div class="card"><div class="t">Morning run</div>
+    <div class="nums"><div style="color:#F6B73C">32:10<small>Time</small></div><div style="color:#8FD3F2">5.2<span>km</span><small>Distance</small></div><div style="color:#F26A4B">148<small>Heart</small></div><div style="color:#F5924A">410<small>Energy</small></div></div>
+  </div>
+  <div class="card"><div class="t">Bench press</div><div class="s">Estimated best <span class="up" style="color:#3DB85A">+5 lb</span> · Squat <span class="down" style="color:#FF453A">−10 lb</span></div>
+    <svg viewBox="0 0 300 90" preserveAspectRatio="none"><polyline fill="none" stroke="#3A434E" stroke-width="2" points="0,70 50,64 100,66 150,52 200,48 250,40 300,30"/><polyline fill="none" stroke="#3DB85A" stroke-width="3" points="0,80 50,72 100,74 150,60 200,50 250,36 300,22"/><circle cx="300" cy="22" r="5" fill="#3DB85A"/></svg>
+  </div>
+  <div class="card"><div class="t">Friends</div>
+    <div class="row"><div class="f" style="border-color:#F6B73C;color:#F6B73C">S</div>Sam<span class="k">Legs · 3 this week</span></div>
+    <div class="row"><div class="f" style="border-color:#8FD3F2;color:#8FD3F2">R</div>Ryan<span class="k">Run · 2 this week</span></div>
+    <div class="row"><div class="f" style="border-color:#F2703F;color:#F2703F">M</div>Maya<span class="k">Rest day</span></div>
+  </div>
+  <div class="ink"><span><b style="background:#181D23;border:1px solid #444"></b>ground #181D23</span><span><b style="background:#3DB85A"></b>you #3DB85A</span><span><b style="background:#F6B73C"></b>time #F6B73C</span><span><b style="background:#8FD3F2"></b>distance #8FD3F2</span><span><b style="background:#A9B6F5"></b>speed #A9B6F5</span><span><b style="background:#F26A4B"></b>heart #F26A4B</span><span><b style="background:#F5924A"></b>energy #F5924A</span></div>
+</div>
+
+<h2>B. The sign itself, no green</h2>
+<p>Same ground. Amber becomes you: done days, what went up, the one button. Ice blue is distance and speed, coral the heart, orange energy; time goes white. Closest to the photo, but the icon, the share pictures and every "green = you" rule change with it.</p>
+<div class="opt" style="--green:#F6B73C">
+  <h3>WEDNESDAY, DECEMBER 23</h3><div class="big">Today</div>
+  <div class="week"><span>M<i style="background:var(--green)"></i></span><span>T<i style="background:var(--green)"></i></span><span>W<i></i></span><span>T<i style="background:var(--green)"></i></span><span>F<i></i></span><span>S<i></i></span><span>S<i></i></span></div>
+  <div class="card"><div class="t">Push day</div><div class="s">Bench press, overhead press, dips</div><button class="cta" style="background:rgba(246,183,60,.16);color:#F6B73C">Start</button></div>
+  <div class="card"><div class="t">Morning run</div>
+    <div class="nums"><div>32:10<small>Time</small></div><div style="color:#8FD3F2">5.2<span>km</span><small>Distance</small></div><div style="color:#F26A4B">148<small>Heart</small></div><div style="color:#F5924A">410<small>Energy</small></div></div>
+  </div>
+  <div class="card"><div class="t">Bench press</div><div class="s">Estimated best <span class="up" style="color:#F6B73C">+5 lb</span> · Squat <span class="down" style="color:#FF453A">−10 lb</span></div>
+    <svg viewBox="0 0 300 90" preserveAspectRatio="none"><polyline fill="none" stroke="#3A434E" stroke-width="2" points="0,70 50,64 100,66 150,52 200,48 250,40 300,30"/><polyline fill="none" stroke="#F6B73C" stroke-width="3" points="0,80 50,72 100,74 150,60 200,50 250,36 300,22"/><circle cx="300" cy="22" r="5" fill="#F6B73C"/></svg>
+  </div>
+  <div class="card"><div class="t">Friends</div>
+    <div class="row"><div class="f" style="border-color:#8FD3F2;color:#8FD3F2">S</div>Sam<span class="k">Legs · 3 this week</span></div>
+    <div class="row"><div class="f" style="border-color:#F2703F;color:#F2703F">R</div>Ryan<span class="k">Run · 2 this week</span></div>
+    <div class="row"><div class="f" style="border-color:#A9B6F5;color:#A9B6F5">M</div>Maya<span class="k">Rest day</span></div>
+  </div>
+  <div class="ink"><span><b style="background:#181D23;border:1px solid #444"></b>ground #181D23</span><span><b style="background:#F6B73C"></b>you #F6B73C</span><span><b style="background:#EEF1F4"></b>time white</span><span><b style="background:#8FD3F2"></b>distance #8FD3F2</span><span><b style="background:#F26A4B"></b>heart #F26A4B</span><span><b style="background:#F5924A"></b>energy #F5924A</span></div>
+</div>
+
+<h2>C. Today's ground, colours tamed</h2>
+<p>Keep #121214 and green. Only the extras move to the sign's families, as in A. For comparison: this shows how much of the calm comes from the blue ground.</p>
+<div class="opt" style="--g:#121214;--btn:#26262A;--track:#333336;--text:#ECECEE;--sub:#98989F;--muted:#818187;--green:#3DB85A">
+  <h3>WEDNESDAY, DECEMBER 23</h3><div class="big">Today</div>
+  <div class="week"><span>M<i style="background:var(--green)"></i></span><span>T<i style="background:var(--green)"></i></span><span>W<i></i></span><span>T<i style="background:var(--green)"></i></span><span>F<i></i></span><span>S<i></i></span><span>S<i></i></span></div>
+  <div class="card"><div class="t">Push day</div><div class="s">Bench press, overhead press, dips</div><button class="cta" style="background:rgba(61,184,90,.16);color:#3DB85A">Start</button></div>
+  <div class="card"><div class="t">Morning run</div>
+    <div class="nums"><div style="color:#F6B73C">32:10<small>Time</small></div><div style="color:#8FD3F2">5.2<span>km</span><small>Distance</small></div><div style="color:#F26A4B">148<small>Heart</small></div><div style="color:#F5924A">410<small>Energy</small></div></div>
+  </div>
+  <div class="ink"><span><b style="background:#121214;border:1px solid #444"></b>ground #121214</span><span><b style="background:#3DB85A"></b>you #3DB85A</span><span>extras as A</span></div>
+</div>
+
+<h2>Today, for comparison</h2>
+<div class="opt" style="--g:#121214;--btn:#26262A;--track:#333336;--text:#ECECEE;--sub:#98989F;--muted:#818187">
+  <div class="card" style="margin-top:0"><div class="t">Morning run</div>
+    <div class="nums"><div style="color:#FFD60A">32:10<small>Time</small></div><div style="color:#63D1FF">5.2<span>km</span><small>Distance</small></div><div style="color:#FF385E">148<small>Heart</small></div><div style="color:#FF9E0A">410<small>Energy</small></div></div>
+  </div>
+  <div class="card"><div class="t">Friends</div>
+    <div class="row"><div class="f" style="border-color:#FA9E40;color:#FA9E40">S</div>Sam<span class="k">Legs · 3 this week</span></div>
+    <div class="row"><div class="f" style="border-color:#739EFF;color:#739EFF">R</div>Ryan<span class="k">Run · 2 this week</span></div>
+    <div class="row"><div class="f" style="border-color:#D973F2;color:#D973F2">M</div>Maya<span class="k">Rest day</span></div>
+  </div>
+</div>
+
+<h2>What doesn't change</h2>
+<ul>
+<li>Red stays system red, only for down. In A and B the heart's coral sits near it; heart is only ever a recorded number, red only an arrow or a minus, so they never share a spot.</li>
+<li>Every word colour passes 4.5:1 on the blue ground (white 15:1, grey 6.7:1, small print 5.2:1, coral 5.6:1).</li>
+<li>Watch, widgets and lock screen stay black.</li>
+</ul>
+<p>Pick one and it gets built in the app beside today's screens before anything becomes the system.</p>
+
+<footer>Proposal, 2026-12-23. Not linked from /design.</footer>
+</main>
+</body>
+</html>
